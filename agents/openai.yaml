@@ -1,0 +1,3 @@
+interface:
+  display_name: "音游 MIDI 作曲与排谱"
+  short_description: "AI 写 MIDI、MuseScore 导真实音色、首拍校准，再转文本精准排音游谱面"
